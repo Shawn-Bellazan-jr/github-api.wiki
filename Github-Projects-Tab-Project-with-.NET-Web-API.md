@@ -33,7 +33,7 @@ Use code [with caution](https://support.google.com/legal/answer/13505487).
 
 **2. Fetching Project Data:**
 
-﻿
+﻿```c#
 [HttpGet]
 public async Task<IActionResult> GetProjects(string owner, string repo)
 {
@@ -48,12 +48,13 @@ public async Task<IActionResult> GetProjects(string owner, string repo)
         return StatusCode(500, "Error retrieving projects.");
     }
 }
+```
 Use code [with caution](https://support.google.com/legal/answer/13505487).
 ﻿
 
 **3. Implementing OAuth 2.0 for User Authentication (Example with OWIN):**
 
-﻿
+﻿```c#
 // Configure OWIN Startup class
 public void Configuration(IAppBuilder app)
 {
@@ -73,12 +74,13 @@ public IActionResult GetAuthenticatedUserData()
     var user = User.Identity.Name;
     // ...
 }
+```
 Use code [with caution](https://support.google.com/legal/answer/13505487).
 ﻿
 
 **4. Data Access Layer (Example with Entity Framework Core):**
 
-﻿
+﻿﻿```c#
 // Project entity
 public class Project
 {
@@ -93,6 +95,7 @@ public class AppDbContext : DbContext
     public DbSet<Project> Projects { get; set; }
     // ...
 }
+```
 Use code [with caution](https://support.google.com/legal/answer/13505487).
 ﻿
 
